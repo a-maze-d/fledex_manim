@@ -2,6 +2,11 @@
 
 This Manim animation shows a school bus loading 10 RGB LED chunks at a house, then delivering one chunk to each of 9 bus stops along a curved road and lighting each stop white. The tenth chunk remains in the bus as it exits. A second cycle re-runs the route without loading or unloading and switches the 9 stop lights off so the video loops seamlessly.
 
+The generated animation looks like this:
+
+https://github.com/user-attachments/assets/46709f03-3769-4f46-bda1-a982e618606f
+
+
 ## Requirements
 
 - Python 3.9+
