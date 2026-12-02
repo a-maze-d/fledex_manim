@@ -1,3 +1,6 @@
+# Copyright 2026, Matthias Reik <fledex@reik.org>
+#
+# SPDX-License-Identifier: Apache-2.0
 manim>=0.18,<0.20
 # Manim 0.19 imports this backport on Python 3.9.1+, but its package marker
 # only installs it through Python 3.9.0.

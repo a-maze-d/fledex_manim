@@ -1,3 +1,7 @@
+# Copyright 2026, Matthias Reik <fledex@reik.org>
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """A looping school-bus LED delivery animation for Manim Community Edition."""
 
 import numpy as np
