@@ -4,8 +4,7 @@ This Manim animation shows a school bus loading 10 RGB LED chunks at a house, th
 
 The generated animation looks like this:
 
-https://github.com/user-attachments/assets/46709f03-3769-4f46-bda1-a982e618606f
-
+<video src="https://private-user-images.githubusercontent.com/988563/726743859-46709f03-3769-4f46-bda1-a982e618606f.mp4" type="video/mp4" preload="auto" crossorigin="anonymous" style="max-height:640px; min-height: 200px" loop controls autoplay muted controls />
 
 ## Requirements
 
@@ -14,18 +13,12 @@ https://github.com/user-attachments/assets/46709f03-3769-4f46-bda1-a982e618606f
 - [Manim Community Edition](https://www.manim.community/)
 - `ffmpeg` for MP4 video output (`sudo apt-get install -y ffmpeg`)
 
-## Setup (macOS)
+## Setup
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-```
-
-Install `ffmpeg` for video output:
-
-```bash
-brew install ffmpeg
 ```
 
 Without `ffmpeg`, only single-frame (`-s`) renders may work.
